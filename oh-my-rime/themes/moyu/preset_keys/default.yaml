@@ -18,59 +18,27 @@ preset_keys:
   # 设置
   # 支持系统：鸿蒙，iOS
   eisu_toggle_setting:
-    {
-      icon: "gearshape.svg",
-      label: "设置",
-      send: Eisu_toggle,
-      select: _setting_board,
-      option: [
-          eisu_toggle_schema_board, # 键盘方案选择
-          eisu_toggle_sound_board, # 声音设置
-          eisu_toggle_haptic_board, # 触感设置
-          eisu_toggle_edit_keyboard_board, # 键盘布局调整
-          eisu_toggle_common_setting_board, # 通用设置
-          function_rime_deploy_schema, # 重新部署当前方案
-          eisu_toggle_fuzzy_pinyin, # 模糊拼音设置
-          eisu_toggle_patch_board, # 补丁管理
-          #      eisu_toggle_cut_setting,              # 剪切板
-          eisu_toggle_clip_board, # 剪切板
-          #      eisu_toggle_search_clip_board,        # 剪切板搜索
-          eisu_toggle_pasteboard_setting_board, # 剪切板设置
-          eisu_toggle_pasteboard_favorite_board, # 收藏的剪切板项目
-          eisu_toggle_file_manager, # 文件管理器
-          #      eisu_toggle_open_web_browser,         # 打开网页浏览器
-          # eisu_toggle_switch_setting,
-          # eisu_toggle_schema_setting,
-          # eisu_toggle_phrases_board,
-          #      eisu_toggle_haptics_board,            # 触觉反馈设置
-          eisu_toggle_emoji, # 表情符号选择器
-          eisu_toggle_patch_predict, # 联想
-          #      eisu_toggle_dismiss_keyboard,         # 收起键盘
-          # eisu_toggle_dismiss_menu,
-          # eisu_toggle_switcher,
-          # eisu_toggle_system_info_board,
-          # eisu_toggle_user_feedback,
-          # 文本编辑功能
-          #      function_keyboard_clearAll,           # 清空输入
-          #      function_keyboard_undo,               # 撤销
-          #      function_keyboard_clearLeft,          # 清除左侧
-          #      function_keyboard_clearRight,         # 清除右侧
-          #      function_keyboard_redo,               # 重做
-          #      function_keyboard_selectAll,          # 全选
-          #      function_keyboard_cut,                # 剪切
-          #      function_keyboard_copy,               # 复制
-          #      function_keyboard_paste,              # 粘贴
-          #      function_keyboard_newline,            # 换行
-
-          # Rime输入法相关功能
-          #      function_rime_switcher,               # 切换
-          function_rime_deploy, # 重新部署Rime
-          #      function_rime_clear,                  # 重新输入
-          function_common_open_host, # 打开主机应用
-        ],
-    }
-  # 清除设置
-  # 支持系统：鸿蒙，iOS
+    icon: gearshape.svg
+    label: 设置
+    send: Eisu_toggle
+    select: _setting_board
+    option:
+    - eisu_toggle_schema_board
+    - eisu_toggle_sound_board
+    - eisu_toggle_haptic_board
+    - eisu_toggle_edit_keyboard_board
+    - eisu_toggle_common_setting_board
+    - function_rime_deploy_schema
+    - eisu_toggle_fuzzy_pinyin
+    - eisu_toggle_patch_board
+    - eisu_toggle_clip_board
+    - eisu_toggle_pasteboard_setting_board
+    - eisu_toggle_pasteboard_favorite_board
+    - eisu_toggle_file_manager
+    - eisu_toggle_emoji
+    - eisu_toggle_patch_predict
+    - function_rime_deploy
+    - function_common_open_host
   eisu_toggle_clear_setting:
     {
       icon: "eraser_line.svg",
@@ -106,24 +74,18 @@ preset_keys:
   # 剪切快捷面板
   # 支持系统：鸿蒙
   eisu_toggle_cut_quick_panel:
-    {
-      icon: "rectangle_and_cut.svg",
-      label: "剪切",
-      send: Eisu_toggle,
-      select: _quick_panel,
-      option:
-        [
-          function_keyboard_selectAllCut,
-          function_keyboard_selectAllCopy,
-          function_keyboard_selectAll,
-          function_keyboard_cut,
-          function_keyboard_copy,
-          function_keyboard_paste,
-          function_keyboard_newline,
-        ],
-    }
-  # 键盘选择
-  # 支持系统：鸿蒙
+    icon: rectangle_and_cut.svg
+    label: 剪切
+    send: Eisu_toggle
+    select: _quick_panel
+    option:
+    - function_keyboard_selectAllCut
+    - function_keyboard_selectAllCopy
+    - function_keyboard_selectAll
+    - function_keyboard_cut
+    - function_keyboard_copy
+    - function_keyboard_paste
+    - function_keyboard_newline
   eisu_toggle_schema_board:
     {
       icon: "keyboard_badge_handwritten.svg",
@@ -536,8 +498,6 @@ preset_keys:
   backspace: { icon: "delete_left.svg", send: BackSpace }
   space: { icon: "space_1.svg", label: " ", send: space }
 
-  send_3: { label: "", send: 3 }
-  send_2: { label: "", send: 2 }
   send_dot: { icon: "textformat.svg", label: ".", send: . }
   send_equal: { icon: "textformat.svg", label: "=", send: "=" }
   #分词
@@ -545,17 +505,7 @@ preset_keys:
   #分号
   send_semicolon: { icon: "textformat.svg", label: ";", send: ";" }
 
-  # 上滑/符号页：用 send 让 Rime 决定全角半角，同时给出稳定标签
-  send_0: { label: "0", send: 0 }
-  send_1: { label: "1", send: 1 }
-  send_2: { label: "2", send: 2 }
-  send_3: { label: "3", send: 3 }
-  send_4: { label: "4", send: 4 }
-  send_5: { label: "5", send: 5 }
-  send_6: { label: "6", send: 6 }
-  send_7: { label: "7", send: 7 }
-  send_8: { label: "8", send: 8 }
-  send_9: { label: "9", send: 9 }
+  # 标点发送键码，由 Rime 决定全角半角。上划数字使用下方 commit_0～commit_9，避免触发选词。
   send_bang: { label: "!", send: "!" }
   send_at: { label: "@", send: "@" }
   send_hash: { label: "#", send: "#" }
@@ -579,6 +529,20 @@ preset_keys:
   send_plus: { label: "+", send: "+" }
   send_comma: { label: ",", send: "," }
   send_period_text: { label: ".", send: "." }
+
+  # 中文键盘使用中文标签；仍发送键码，由 Rime 处理标点与正在输入的编码。
+  send_zh_bang: { label: "！", send: "!" }
+  send_zh_lparen: { label: "（", send: "(" }
+  send_zh_rparen: { label: "）", send: ")" }
+  commit_zh_quote_left: { label: "「", commit: "「" }
+  commit_zh_quote_right: { label: "」", commit: "」" }
+  send_zh_slash: { label: "、", send: "/" }
+  send_zh_semicolon: { label: "；", send: ";" }
+  send_zh_question: { label: "？", send: "?" }
+  send_zh_colon: { label: "：", send: ":" }
+  send_zh_underscore: { label: "——", send: "_" }
+  send_zh_comma: { label: "，", send: "," }
+  send_zh_period: { label: "。", send: "." }
 
   select_second: { label: "次选", send: 2 }
   select_third: { label: "三选", send: 3 }
@@ -1126,105 +1090,53 @@ preset_keys:
   #清屏操作。option可带参数。0为上屏第一个候选；无参数为则不上屏。
   # 支持系统：鸿蒙
   function_keyboard_clearAll:
-    {
-      icon: "clean.svg",
-      label: "清空",
-      send: function,
-      command: keyboard.clearAll,
-      option: "",
-    }
+    {icon: clean.svg, label: 清空, send: function, command: keyboard.clearAll, option: ''}
   #撤销
   # 支持系统：鸿蒙
   function_keyboard_undo:
-    {
-      icon: "undo.svg",
-      label: "撤销",
-      send: function,
-      command: keyboard.undo,
-      option: "",
-    }
+    {icon: undo.svg, label: 撤销, send: function, command: keyboard.undo, option: ''}
   #左清空
   # 支持系统：鸿蒙
   function_keyboard_clearLeft:
-    {
-      icon: "delete_left.svg",
-      label: "左清空",
-      send: function,
-      command: keyboard.clearLeft,
-      option: "",
-    }
-  #右清空
-  # 支持系统：鸿蒙
+    icon: delete_left.svg
+    label: 左清空
+    send: function
+    command: keyboard.clearLeft
+    option: ''
   function_keyboard_clearRight:
-    {
-      icon: "delete_left.svg",
-      label: "右清空",
-      send: function,
-      command: keyboard.clearRight,
-      option: "",
-    }
-  #重做
-  # 支持系统：鸿蒙
+    icon: delete_left.svg
+    label: 右清空
+    send: function
+    command: keyboard.clearRight
+    option: ''
   function_keyboard_redo:
-    {
-      icon: "redo.svg",
-      label: "重做",
-      send: function,
-      command: keyboard.redo,
-      option: "",
-    }
+    {icon: redo.svg, label: 重做, send: function, command: keyboard.redo, option: ''}
   #全选
   # 支持系统：鸿蒙6
   function_keyboard_selectAll:
-    {
-      icon: "smart_selection_area.svg",
-      label: "全选",
-      send: function,
-      command: keyboard.selectAll,
-      option: "",
-    }
+    {icon: smart_selection_area.svg, label: 全选, send: function, command: keyboard.selectAll, option: ''}
   #剪切
   # 支持系统：鸿蒙6
   function_keyboard_cut:
-    {
-      icon: "cut.svg",
-      label: "剪切",
-      send: function,
-      command: keyboard.cut,
-      option: "",
-    }
+    {icon: cut.svg, label: 剪切, send: function, command: keyboard.cut, option: ''}
   #复制
   # 支持系统：鸿蒙6
   function_keyboard_copy:
-    {
-      icon: "doc_plaintext_2.svg",
-      label: "复制",
-      send: function,
-      command: keyboard.copy,
-      option: "",
-    }
+    {icon: doc_plaintext_2.svg, label: 复制, send: function, command: keyboard.copy, option: ''}
   #粘贴
   # 支持系统：鸿蒙6(现在有鸿蒙bug。暂时无效)
   function_keyboard_paste:
-    {
-      icon: "text_clipboard.svg",
-      label: "粘贴",
-      send: function,
-      command: keyboard.paste,
-      option: "",
-    }
-  #换行
-  # 支持系统：鸿蒙
+    icon: text_clipboard.svg
+    label: 粘贴
+    send: function
+    command: keyboard.paste
+    option: ''
   function_keyboard_newline:
-    {
-      icon: "return_down_left.svg",
-      label: "换行",
-      send: function,
-      command: keyboard.newline,
-      option: "",
-    }
-  #方案开关
-  # 支持系统：鸿蒙
+    icon: return_down_left.svg
+    label: 换行
+    send: function
+    command: keyboard.newline
+    option: ''
   function_rime_switcher:
     {
       icon: "more.svg",
@@ -1307,3 +1219,251 @@ preset_keys:
       command: common.open_vip,
       option: "",
     }
+
+  # 多屏切页和原生候选选择命令。
+  moyu_symbols_md_sm:
+    label: 符号
+    send: Eisu_toggle
+    select: symbols_md_sm
+  moyu_number_md_sm:
+    label: '123'
+    send: Eisu_toggle
+    select: number_md_sm
+  moyu_english_md_sm:
+    label: 英
+    send: Eisu_toggle
+    select: english_md_sm
+  moyu_chinese_md_sm:
+    label: 中
+    send: Eisu_toggle
+    select: default_md_sm
+  moyu_return_md_sm:
+    label: 返回
+    send: Eisu_toggle
+    select: default_md_sm
+  moyu_symbols_md_md:
+    label: 符号
+    send: Eisu_toggle
+    select: symbols_md_md
+  moyu_number_md_md:
+    label: '123'
+    send: Eisu_toggle
+    select: number_md_md
+  moyu_english_md_md:
+    label: 英
+    send: Eisu_toggle
+    select: english_md_md
+  moyu_chinese_md_md:
+    label: 中
+    send: Eisu_toggle
+    select: default_md_md
+  moyu_return_md_md:
+    label: 返回
+    send: Eisu_toggle
+    select: default_md_md
+  moyu_symbols_md_lg:
+    label: 符号
+    send: Eisu_toggle
+    select: symbols_md_lg
+  moyu_number_md_lg:
+    label: '123'
+    send: Eisu_toggle
+    select: number_md_lg
+  moyu_english_md_lg:
+    label: 英
+    send: Eisu_toggle
+    select: english_md_lg
+  moyu_chinese_md_lg:
+    label: 中
+    send: Eisu_toggle
+    select: default_md_lg
+  moyu_return_md_lg:
+    label: 返回
+    send: Eisu_toggle
+    select: default_md_lg
+  moyu_symbols_lg_sm:
+    label: 符号
+    send: Eisu_toggle
+    select: symbols_lg_sm
+  moyu_number_lg_sm:
+    label: '123'
+    send: Eisu_toggle
+    select: number_lg_sm
+  moyu_english_lg_sm:
+    label: 英
+    send: Eisu_toggle
+    select: english_lg_sm
+  moyu_chinese_lg_sm:
+    label: 中
+    send: Eisu_toggle
+    select: default_lg_sm
+  moyu_return_lg_sm:
+    label: 返回
+    send: Eisu_toggle
+    select: default_lg_sm
+  function_candidate_select_second:
+    label: 次选
+    send: function
+    command: candidate.select
+    option: 1
+  function_candidate_select_third:
+    label: 三选
+    send: function
+    command: candidate.select
+    option: 2
+
+  # 下滑撤销专用：空白提示保留手势，菜单仍使用带名称/图标的原撤销事件。
+  function_keyboard_undo_gesture:
+    label: " "
+    send: function
+    command: keyboard.undo
+    option: ""
+
+  # 1.0.8：原生编辑与剪贴板；动作图标直接沿用参考。
+  moyu_digit_circle_0:
+    label: ⓪
+    commit: ⓪
+  moyu_digit_sup_0:
+    label: ⁰
+    commit: ⁰
+  moyu_digit_circle_1:
+    label: ①
+    commit: ①
+  moyu_digit_sup_1:
+    label: ¹
+    commit: ¹
+  moyu_digit_circle_2:
+    label: ②
+    commit: ②
+  moyu_digit_sup_2:
+    label: ²
+    commit: ²
+  moyu_digit_circle_3:
+    label: ③
+    commit: ③
+  moyu_digit_sup_3:
+    label: ³
+    commit: ³
+  moyu_digit_circle_4:
+    label: ④
+    commit: ④
+  moyu_digit_sup_4:
+    label: ⁴
+    commit: ⁴
+  moyu_digit_circle_5:
+    label: ⑤
+    commit: ⑤
+  moyu_digit_sup_5:
+    label: ⁵
+    commit: ⁵
+  moyu_digit_circle_6:
+    label: ⑥
+    commit: ⑥
+  moyu_digit_sup_6:
+    label: ⁶
+    commit: ⁶
+  moyu_digit_circle_7:
+    label: ⑦
+    commit: ⑦
+  moyu_digit_sup_7:
+    label: ⁷
+    commit: ⁷
+  moyu_digit_circle_8:
+    label: ⑧
+    commit: ⑧
+  moyu_digit_sup_8:
+    label: ⁸
+    commit: ⁸
+  moyu_digit_circle_9:
+    label: ⑨
+    commit: ⑨
+  moyu_digit_sup_9:
+    label: ⁹
+    commit: ⁹
+
+  # 中文页手势：英文提示保持原样，直接提交中文标点；英文页不引用这些事件。
+  moyu_cn_gesture_a:
+    label: '!'
+    commit: ！
+  moyu_cn_gesture_f:
+    label: $
+    commit: ￥
+  moyu_cn_gesture_k:
+    label: (
+    commit: （
+  moyu_cn_gesture_l:
+    label: )
+    commit: ）
+  moyu_cn_gesture_z:
+    label: ''''
+    text: "“”{Left}"
+  moyu_cn_gesture_x:
+    label: /
+    commit: 、
+  moyu_cn_gesture_c:
+    label: '-'
+    commit: ──
+  moyu_cn_gesture_v:
+    label: _
+    commit: ——
+  moyu_cn_gesture_b:
+    label: ':'
+    commit: ：
+  moyu_cn_gesture_n:
+    label: ;
+    commit: ；
+  moyu_cn_gesture_m:
+    label: '?'
+    commit: ？
+
+  # 长按变体：直接提交，显示实际符号，单组最多三项。
+  moyu_currency_cny:
+    label: ￥
+    commit: ￥
+  moyu_currency_eur:
+    label: €
+    commit: €
+  moyu_en_square_l:
+    label: '['
+    commit: '['
+  moyu_en_square_r:
+    label: ']'
+    commit: ']'
+  moyu_en_curly_l:
+    label: '{'
+    commit: '{'
+  moyu_en_curly_r:
+    label: '}'
+    commit: '}'
+
+  # 顶行数字长按第三项：下标数字。
+  moyu_digit_sub_0:
+    label: ₀
+    commit: ₀
+  moyu_digit_sub_1:
+    label: ₁
+    commit: ₁
+  moyu_digit_sub_2:
+    label: ₂
+    commit: ₂
+  moyu_digit_sub_3:
+    label: ₃
+    commit: ₃
+  moyu_digit_sub_4:
+    label: ₄
+    commit: ₄
+  moyu_digit_sub_5:
+    label: ₅
+    commit: ₅
+  moyu_digit_sub_6:
+    label: ₆
+    commit: ₆
+  moyu_digit_sub_7:
+    label: ₇
+    commit: ₇
+  moyu_digit_sub_8:
+    label: ₈
+    commit: ₈
+  moyu_digit_sub_9:
+    label: ₉
+    commit: ₉

@@ -1,17 +1,217 @@
-# default settings
-# encoding: utf-8
-
+# 沿用原版命名和普通字符键配色；数字页与符号页数字键使用相同的普通按键事件。
 style:
   __include: ./../public/style/default:/style
+  hmos:
+    dark: dark
+    dark_land: dark_land
+    dark_lg_sm: dark_lg_sm
+    dark_md_lg: dark_md_lg
+    dark_md_md: dark_md_md
+    dark_md_sm: dark_md_sm
+    dark_sm_md: dark_sm_md
+    keyboards:
+    - default
+    - english
+    - number
+    - symbols
+    keyboards_lg_sm:
+    - default_lg_sm
+    - english_lg_sm
+    - number_lg_sm
+    - symbols_lg_sm
+    keyboards_md_lg:
+    - default_md_lg
+    - english_md_lg
+    - number_md_lg
+    - symbols_md_lg
+    keyboards_md_md:
+    - default_md_md
+    - english_md_md
+    - number_md_md
+    - symbols_md_md
+    keyboards_md_sm:
+    - default_md_sm
+    - english_md_sm
+    - number_md_sm
+    - symbols_md_sm
+    light: light
+    light_land: light_land
+    light_lg_sm: light_lg_sm
+    light_md_lg: light_md_lg
+    light_md_md: light_md_md
+    light_md_sm: light_md_sm
+    light_sm_md: light_sm_md
+  iPadOS:
+    dark: dark_md_lg
+    dark_land: dark_lg_sm
+    keyboards:
+    - default_md_lg
+    - english_md_lg
+    - number_md_lg
+    - symbols_md_lg
+    keyboards_land:
+    - default_lg_sm
+    - english_lg_sm
+    - number_lg_sm
+    - symbols_lg_sm
+    light: light_md_lg
+    light_land: light_lg_sm
 preset_styles:
   __include: ./../public/preset_styles/default:/preset_styles
+  light_land:
+    candidate: default_land
+    color_schema: default
+    font: moyu_land
+  dark_land:
+    candidate: default_land
+    color_schema: dark
+    font: moyu_land
+  dark_sm_md:
+    candidate: default_sm_md
+    color_schema: dark
+    font: default_sm_md
+    keyboards:
+    - default_sm_md
+    - english_sm_md
+    - number_sm_md
+    - symbols_sm_md
+  dark_lg_sm:
+    candidate: default_land
+    color_schema: dark
+    font: moyu_land
+    keyboards:
+    - default_lg_sm
+    - english_lg_sm
+    - number_lg_sm
+    - symbols_lg_sm
+  dark_md_lg:
+    candidate: default
+    color_schema: dark
+    font: default
+    keyboards:
+    - default_md_lg
+    - english_md_lg
+    - number_md_lg
+    - symbols_md_lg
+  dark_md_md:
+    candidate: default
+    color_schema: dark
+    font: default
+    keyboards:
+    - default_md_md
+    - english_md_md
+    - number_md_md
+    - symbols_md_md
+  dark_md_sm:
+    candidate: default_land
+    color_schema: dark
+    font: moyu_land
+    keyboards:
+    - default_md_sm
+    - english_md_sm
+    - number_md_sm
+    - symbols_md_sm
+  light_lg_sm:
+    candidate: default_land
+    color_schema: default
+    font: moyu_land
+    keyboards:
+    - default_lg_sm
+    - english_lg_sm
+    - number_lg_sm
+    - symbols_lg_sm
+  light_md_lg:
+    candidate: default
+    color_schema: default
+    font: default
+    keyboards:
+    - default_md_lg
+    - english_md_lg
+    - number_md_lg
+    - symbols_md_lg
+  light_md_md:
+    candidate: default
+    color_schema: default
+    font: default
+    keyboards:
+    - default_md_md
+    - english_md_md
+    - number_md_md
+    - symbols_md_md
+  light_md_sm:
+    candidate: default_land
+    color_schema: default
+    font: moyu_land
+    keyboards:
+    - default_md_sm
+    - english_md_sm
+    - number_md_sm
+    - symbols_md_sm
 preset_candidates:
   __include: ./../public/preset_candidates/default:/preset_candidates
 preset_fonts:
   __include: ./../public/preset_fonts/default:/preset_fonts
+  moyu_land:
+    candidate_text_size: 22
+    comment_text_size: 12
+    key_down_press_text_offset_x: 0
+    key_down_press_text_offset_y: 0
+    key_down_text_offset_x: 0
+    key_down_text_offset_y: 0
+    key_long_text_size: 14
+    key_press_text_offset_x: 0
+    key_press_text_offset_y: 0
+    key_text_offset_x: 0
+    key_text_offset_y: 0
+    key_text_size: 16
+    key_upper_press_text_offset_x: 0
+    key_upper_press_text_offset_y: 0
+    key_upper_text_offset_x: 0
+    key_upper_text_offset_y: 0
+    key_upper_text_size: 6
+    long_preview_text_size: 20
+    preview_text_offset_x: 0
+    preview_text_offset_y: 0
+    preview_text_size: 34
+    specified_name:
+      backspace:
+        key_text_size: 16
+      candidate_composition_text_list:
+        candidate_text_size: 24
+      candidate_pasteboard:
+        candidate_text_size: 24
+      candidate_pasteboard_banner:
+        candidate_text_size: 26
+      candidate_symbol_bottom:
+        candidate_text_size: 18
+      candidate_symbol_left:
+        candidate_text_size: 16
+      candidate_text_collection_view:
+        candidate_text_size: 20
+      candidate_tools:
+        candidate_text_size: 24
+      confirm:
+        key_text_size: 16
+      delimiter:
+        key_text_size: 15
+      english:
+        key_text_size: 16
+      english_keyboard:
+        key_text_size: 24
+      mode_switch_cn_or_en:
+        key_text_size: 5
+      number:
+        key_text_size: 16
+      return:
+        key_text_size: 16
+      shift:
+        key_text_size: 16
+      symbol:
+        key_text_size: 16
+    text_size: 10
 preset_color_schemes:
   __include: ./../public/preset_color_schemes/default:/preset_color_schemes
-preset_keys: 
+preset_keys:
   __include: ./preset_keys/default:/preset_keys
 preset_keyboards:
   __include: ./preset_keyboards/default:/preset_keyboards
